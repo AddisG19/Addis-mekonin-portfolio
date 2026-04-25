@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo" style="color: aqua">Portfolio</a>
+
+      <i class="bx bx-menu" id="menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Addis Mekonin</h1>
+        <h3>And I'm a <span class="multiple-text"></span></h3>
+        <p>
+          Merging the logic of Web Development with the creativity of Graphics
+          and the emotion of Video.
+        </p>
+
+        <div class="social-media">
+          <a href="https://www.facebook.com/adismak" target="_blank"
+            ><i class="bx bxl-facebook"></i
+          ></a>
+          <a href="https://t.me/ad12_G19" target="_blank"
+            ><i class="bx bxl-telegram"></i
+          ></a>
+          <a href="https://www.linkedin.com/in/adismak" target="_blank"
+            ><i class="bx bxl-linkedin"></i
+          ></a>
+          <a href="https://www.instagram.com/addis19"
+            ><i class="bx bxl-instagram"></i
+          ></a>
+        </div>
+
+        <a href="officialCV.png" view="Addis_Mekonin_CV" class="btn">view CV</a>
+      </div>
+
+      <div class="home-img">
+        <img src="./addis.png" alt="Addis Mekonin" />
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="./aboutme.png" style="border-radius: 40px" alt="About Me" />
+      </div>
+
+      <div class="about-content">
+        <h2 class="heading">About <span>Me</span></h2>
+        <h3>Frontend Developer & Graphic Designer</h3>
+        <p>
+          <b
+            >I am a multi-disciplinary creative based in Jimma, bridging the gap
+            between code, design, and motion. As a Frontend Developer and
+            Information Science student, I don't just build websites that
+            function—I build digital experiences that feel alive. My background
+            in Graphic Design ensures that every pixel has a purpose, while my
+            expertise in Video Editing allows me to craft compelling narratives
+            that keep users engaged. Whether I’m writing clean JavaScript code,
+            designing a brand identity in Photoshop, or color-grading a
+            cinematic sequence in Premiere Pro, my goal remains the same: to
+            turn complex ideas into elegant, visual realities."</b
+          >
+        </p>
+        <a href="./details.html" class="btn">Read More</a>
+      </div>
+    </section>
+
+    <section class="services" id="skills">
+      <h2 class="heading">My <span>Services</span></h2>
+
+      <div class="services-container">
+        <div class="services-box">
+          <i class="bx bx-code-alt"></i>
+          <h3>Web Development</h3>
+          <p>
+            Building responsive and efficient websites using HTML, CSS,
+            JavaScript, and modern frameworks.
+          </p>
+          <a href="./details.html" class="btn">Read More</a>
+        </div>
+
+        <div class="services-box">
+          <i class="bx bxs-paint"></i>
+          <h3>graphics Design</h3>
+          <p>
+            Creating compelling graphics for digital and print media, including
+            logos, brochures, and social media content.
+          </p>
+          <a href="./details.html" class="btn">Read More</a>
+        </div>
+
+        <div class="services-box">
+          <i class="bx bx-video"></i>
+          <h3>Video Editing</h3>
+          <p>
+            Professional video editing using CapCut and Adobe Premiere Pro for
+            high-quality content creation.
+          </p>
+          <a href="./details.html" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="projects">
+      <h2 class="heading">Latest <span>Projects</span></h2>
+
+      <div class="portfolio-container">
+        <div class="portfolio-box">
+          <img src="./aboutme.png" alt="Project 1" />
+          <div class="portfolio-layer">
+            <h4>Web development</h4>
+            <p>
+              Building responsive and efficient websites using modern web
+              technologies.
+            </p>
+            <a href="./details.html#webdev"
+              ><i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="portfolio-box">
+          <img src="./pro4 (2).png" alt="Project 2" />
+          <div class="portfolio-layer">
+            <h4>graphics design</h4>
+            <p>Creating compelling graphics for digital and print media.</p>
+            <a href="./details.html#projects-detail"
+              ><i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="portfolio-box">
+          <img src="./pro1.png" alt="Project 3" />
+          <div class="portfolio-layer">
+            <h4>Video Project</h4>
+            <p>A brief description of Project Three goes here.</p>
+            <a href="./details.html#projects-detail"
+              ><i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me!</span></h2>
+
+      <form action="#">
+        <div class="input-box">
+          <input type="text" placeholder="Full Name" />
+          <input type="email" placeholder="Email Address" />
+        </div>
+        <div class="input-box">
+          <input type="number" placeholder="Mobile Number" />
+          <input type="text" placeholder="Email Subject" />
+        </div>
+        <textarea
+          name=""
+          id=""
+          cols="30"
+          rows="10"
+          placeholder="Your Message"
+        ></textarea>
+        <input type="submit" value="Send Message" class="btn" />
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-text">
+        <p>Copyright &copy; 2025 Addis Mekonin | All Rights Reserved.</p>
+      </div>
+      <div class="footer-iconTop">
+        <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
